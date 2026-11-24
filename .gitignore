@@ -1,6 +1,4 @@
 # Environments
-.env
-.env.*
 venv/
 .venv/
 env/
@@ -16,6 +14,7 @@ __pycache__/
 *.log
 
 # OS & IDE
-.vscode/
 .DS_Store
 Thumbs.db
+config.bat
+node_modules
